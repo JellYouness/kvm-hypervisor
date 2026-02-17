@@ -1,0 +1,7 @@
+🌱 Starting database seed...
+✅ Admin user created successfully!
+   Username: admin
+   Email: admin@kvm-hypervisor.local
+   Role: admin
+   ⚠️  Default password: admin123
+   ⚠️  Please change the password after first login!
